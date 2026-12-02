@@ -1,0 +1,14 @@
+# Office temporary lock files
+~$*
+
+# Local temporary files and caches
+/tmp/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Local credentials; examples may be tracked
+.env
+.env.*
+!.env.example
